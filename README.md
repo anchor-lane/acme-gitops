@@ -1,6 +1,6 @@
 # acme-gitops
 
-Sample GitOps repo for the example BYO team `acme` on [Forge](https://github.com/MohitSG96/forge).
+Sample GitOps repo for the example BYO team `acme` on [Forge](https://github.com/anchor-lane/anchorlane).
 It holds no secrets and no real configuration.
 
 Forge's `acme-apps` ApplicationSet (project `byo-acme`) turns every `<env>/<name>/config.yaml` in
