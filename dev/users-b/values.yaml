@@ -1,0 +1,12 @@
+# Settings of users-b in dev, for the Anchorlane chart anchor-app.
+kind: service
+image:
+  repository: ghcr.io/anchor-lane/acme-users
+  tag: 1.0.0
+imagePullSecrets:
+  - name: registry-9c5fb5a793
+port: 3000
+probes:
+  livenessPath: /health
+ingress:
+  host: users-b.dev.acme.anchor.localtest.me
