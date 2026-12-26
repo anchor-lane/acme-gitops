@@ -1,0 +1,2 @@
+# Deploys this folder as the Argo CD application acme--users-dev.
+name: users

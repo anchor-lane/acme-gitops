@@ -1,0 +1,16 @@
+# The page of users in the Anchorlane portal. The owner must stay acme.
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: users
+  description: Users of the example team acme
+  links:
+    - url: https://users.dev.acme.anchor.localtest.me
+      title: App (dev)
+    - url: https://github.com/anchor-lane/acme-users
+      title: Source
+spec:
+  type: service
+  lifecycle: experimental
+  owner: acme
+  system: anchor
