@@ -4,7 +4,7 @@ kind: service
 system: anchor
 image:
   repository: ghcr.io/anchor-lane/acme-users
-  tag: "1.1.0"
+  tag: "1.2.0"
 imagePullSecrets:
   - name: registry-9c5fb5a793
 port: 3000
