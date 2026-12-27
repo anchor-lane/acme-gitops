@@ -1,10 +1,10 @@
 # Settings of users in dev, for the Anchorlane chart anchor-app.
-# The Secret users-env was entered in the portal and holds: USERS_API_KEY.
+# The Secret users-env was entered in the portal and holds: SECOND_KEY, USERS_API_KEY.
 kind: service
 system: anchor
 image:
   repository: ghcr.io/anchor-lane/acme-users
-  tag: 1.0.0
+  tag: "1.1.0"
 imagePullSecrets:
   - name: registry-9c5fb5a793
 port: 3000
@@ -12,7 +12,10 @@ probes:
   livenessPath: /health
 env:
   GREETING: Hello from acme
+  REGION: "eu-west"
+  FEATURE_X: "no"
 envFromSecret:
   - users-env
 ingress:
   host: users.dev.acme.anchor.localtest.me
+secretsUpdatedAt: "2026-12-27T04:18:28.340Z"
